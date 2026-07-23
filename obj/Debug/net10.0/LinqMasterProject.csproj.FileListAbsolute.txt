@@ -1,0 +1,14 @@
+D:\.NET\LinqMasterProject\obj\Debug\net10.0\LinqMasterProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET\LinqMasterProject\obj\Debug\net10.0\LinqMasterProject.AssemblyInfoInputs.cache
+D:\.NET\LinqMasterProject\obj\Debug\net10.0\LinqMasterProject.AssemblyInfo.cs
+D:\.NET\LinqMasterProject\obj\Debug\net10.0\LinqMasterProject.csproj.CoreCompileInputs.cache
+D:\.NET\LinqMasterProject\bin\Debug\net10.0\LinqMasterProject.exe
+D:\.NET\LinqMasterProject\bin\Debug\net10.0\LinqMasterProject.deps.json
+D:\.NET\LinqMasterProject\bin\Debug\net10.0\LinqMasterProject.runtimeconfig.json
+D:\.NET\LinqMasterProject\bin\Debug\net10.0\LinqMasterProject.dll
+D:\.NET\LinqMasterProject\bin\Debug\net10.0\LinqMasterProject.pdb
+D:\.NET\LinqMasterProject\obj\Debug\net10.0\LinqMasterProject.dll
+D:\.NET\LinqMasterProject\obj\Debug\net10.0\refint\LinqMasterProject.dll
+D:\.NET\LinqMasterProject\obj\Debug\net10.0\LinqMasterProject.pdb
+D:\.NET\LinqMasterProject\obj\Debug\net10.0\LinqMasterProject.genruntimeconfig.cache
+D:\.NET\LinqMasterProject\obj\Debug\net10.0\ref\LinqMasterProject.dll
