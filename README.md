@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LINQ Master Reference
 
 LINQ is one of the most important features in modern C# development. It gives developers a consistent and expressive way to query collections, databases, XML, and other data sources using a single programming model.
@@ -182,3 +183,7 @@ If you would like to improve the content, add new learning material, or fix an i
 ## License
 
 This project is licensed under the MIT License.
+=======
+# Mastering-LINQ
+A complete LINQ reference with practical examples, performance insights, and EF Core integration.
+>>>>>>> 8b8cee95b49a6943151546ed390b74f2c73887fb
