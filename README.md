@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # LINQ Master Reference
 
 LINQ is one of the most important features in modern C# development. It gives developers a consistent and expressive way to query collections, databases, XML, and other data sources using a single programming model.
